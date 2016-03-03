@@ -1,1 +1,2 @@
-Welcome to the akshayjagtiani.info wiki!
+=Code Component=
+The component which carries formatted pretty printed code.
